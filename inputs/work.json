@@ -1,0 +1,33 @@
+[
+  {
+    "id": "P-512",
+    "line": "A",
+    "portion": "H12",
+    "units": 60,
+    "kind": "allocated",
+    "cost_type": "standard",
+    "amount": "75.00",
+    "at": "2026-12-03T09:38:00+08:00"
+  },
+  {
+    "id": "P-519",
+    "line": "A",
+    "portion": "H12",
+    "units": 60,
+    "kind": "custom_committed",
+    "cost_type": "irreversible_packaging",
+    "amount": "85.00",
+    "at": "2026-12-03T10:20:00+08:00",
+    "sent_at": "2026-12-03T12:15:00+08:00"
+  },
+  {
+    "id": "P-520",
+    "line": "A",
+    "portion": "H13",
+    "units": 40,
+    "kind": "custom_committed",
+    "cost_type": "committed_labour",
+    "amount": "67.00",
+    "at": "2026-12-03T10:22:00+08:00"
+  }
+]

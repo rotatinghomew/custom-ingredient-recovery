@@ -1,0 +1,59 @@
+{
+  "offers": [
+    {
+      "id": "RE-1",
+      "new_order": "ALT-71",
+      "portions": [
+        "H12"
+      ],
+      "units": 38,
+      "approved_spec": "SP61-r2",
+      "due": "2026-12-12",
+      "expected_net": "70.00"
+    },
+    {
+      "id": "RE-2",
+      "new_order": "ALT-72",
+      "portions": [
+        "H12"
+      ],
+      "units": 38,
+      "approved_spec": "SP61-r3",
+      "due": "2026-12-15",
+      "expected_net": "64.00"
+    }
+  ],
+  "receipts": [
+    {
+      "id": "RT1",
+      "offer": "RE-1",
+      "event": "conversion",
+      "units": 38,
+      "cost": "11.00",
+      "at": "2026-12-03T12:30:00+08:00"
+    },
+    {
+      "id": "RT2",
+      "offer": "RE-1",
+      "event": "cancelled_by_new_buyer",
+      "units": 38,
+      "at": "2026-12-03T13:10:00+08:00"
+    },
+    {
+      "id": "RT3",
+      "offer": "RE-2",
+      "event": "paid",
+      "units": 38,
+      "net_before_conversion": "66.00",
+      "at": "2026-12-03T14:50:00+08:00"
+    }
+  ],
+  "accounts": {
+    "id": "INV-5",
+    "cancel": "C-27",
+    "signed_costs": [
+      "P-519"
+    ],
+    "posted_at": "2026-12-03T12:20:00+08:00"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "CUSTOM-71",
+  "buyer": "CUST-19",
+  "currency": "CNY",
+  "spec": "SP61-r2",
+  "lines": [
+    {
+      "id": "A",
+      "sku": "F60",
+      "units": 100,
+      "cancel_until": "2026-12-03T11:00:00+08:00",
+      "survives_partial": true
+    },
+    {
+      "id": "B",
+      "sku": "F61",
+      "units": 140,
+      "cancel_until": "2026-12-03T09:00:00+08:00",
+      "survives_partial": false
+    }
+  ],
+  "terms": {
+    "cancellable_before": [
+      "standard",
+      "allocated",
+      "custom_committed"
+    ],
+    "eligible_costs": [
+      "irreversible_packaging",
+      "committed_labour",
+      "actual_disposal"
+    ],
+    "recovery_hold_to": "2026-12-22",
+    "saved_packing_rate_per_unit": "0.34"
+  },
+  "requests": [
+    {
+      "id": "C-27",
+      "by": "CUST-19",
+      "line": "A",
+      "cancel_units": 60,
+      "spec": "SP61-r2",
+      "received_at": "2026-12-03T10:26:00+08:00"
+    }
+  ]
+}
